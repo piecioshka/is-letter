@@ -5,7 +5,7 @@
 [![downloads count](https://img.shields.io/npm/dt/is-letter.svg)](https://www.npmjs.com/package/is-letter)
 [![size](https://packagephobia.com/badge?p=is-letter)](https://packagephobia.com/result?p=is-letter)
 [![license](https://img.shields.io/npm/l/is-letter.svg)](https://piecioshka.mit-license.org)
-[![github-ci](https://github.com/piecioshka/is-letter/actions/workflows/testing.yml/badge.svg)](https://github.com/piecioshka/is-letter/actions/workflows/testing.yml)
+[![github-ci](https://github.com/piecioshka/is-letter/actions/workflows/ci.yml/badge.svg)](https://github.com/piecioshka/is-letter/actions/workflows/ci.yml)
 
 🔨 Is it a letter?
 
