@@ -18,11 +18,19 @@ npm install is-letter
 ```
 
 ```javascript
-var isLetter = require('is-letter');
+const isLetter = require('is-letter');
+// or: import isLetter from 'is-letter';
 
 isLetter('a'); // => true
+isLetter('ą'); // => true
+isLetter('𝒜'); // => true (letters outside the BMP)
+isLetter('a\u0328'); // => true (input is normalized to NFC)
 isLetter('abba'); // => false
+isLetter('1'); // => false
+isLetter(null); // => false
 ```
+
+A letter is a single code point from the Unicode category `L` (`/^\p{L}$/u`), checked after `value.normalize('NFC')`. Requires Node.js 12 or newer.
 
 ## License
 

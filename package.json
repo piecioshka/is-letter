@@ -21,7 +21,7 @@
         "url": "git+ssh://git@github.com/piecioshka/is-letter.git"
     },
     "engines": {
-        "node": ">=8"
+        "node": ">=12"
     },
     "keywords": [
         "is",
@@ -36,5 +36,19 @@
         "!**/*.spec.*",
         "LICENSE"
     ],
-    "main": "./src/index.js"
+    "main": "./src/index.js",
+    "types": "./src/index.d.ts",
+    "exports": {
+        ".": {
+            "import": {
+                "types": "./src/index.d.mts",
+                "default": "./src/index.mjs"
+            },
+            "require": {
+                "types": "./src/index.d.ts",
+                "default": "./src/index.js"
+            }
+        },
+        "./package.json": "./package.json"
+    }
 }
